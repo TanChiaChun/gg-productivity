@@ -1,0 +1,26 @@
+name: CI
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      run_markdown:
+        required: true
+        type: boolean
+        default: true
+permissions:
+  contents: read
+jobs:
+  markdown:
+    if: ${{ github.event_name != 'workflow_dispatch' || inputs.run_markdown }}
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    uses: TanChiaChun/git-hooks/.github/workflows/workflows-markdown.yml@main
+    with:
+      os: ${{ matrix.os }}
+      submodules: true
