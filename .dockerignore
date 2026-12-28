@@ -1,2 +1,9 @@
+# Node.js
+node_modules
+
+# Nuxt
+.nuxt
+.output
+
 # Submodule
 git-hooks/.git
