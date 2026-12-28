@@ -5,6 +5,7 @@
     "build": "nuxt build",
     "dev": "nuxt dev",
     "format": "prettier --config ./git-hooks/config/.prettierrc.json --write .",
+    "lint": "eslint --fix .",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
     "typecheck": "nuxt typecheck"
@@ -15,6 +16,8 @@
     "vue-router": "^5.7.7"
   },
   "devDependencies": {
+    "@nuxt/eslint": "^1.17.0",
+    "eslint": "^10.17.0",
     "prettier": "3.10.3",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "typescript": "^6.0.3",
