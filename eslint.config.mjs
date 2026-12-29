@@ -8,4 +8,6 @@ export default withNuxt(
   globalIgnores(['git-hooks/']),
 
   perfectionist.configs['recommended-natural'],
+
+  { rules: { '@typescript-eslint/explicit-function-return-type': 'error' } },
 )
