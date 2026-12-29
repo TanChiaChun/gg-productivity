@@ -4,3 +4,6 @@
 # Nuxt
 /.nuxt/
 /.output/
+
+# Vitest
+/coverage/

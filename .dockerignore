@@ -5,5 +5,8 @@ node_modules
 .nuxt
 .output
 
+# Vitest
+coverage
+
 # Submodule
 git-hooks/.git
