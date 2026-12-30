@@ -8,5 +8,9 @@ node_modules
 # Vitest
 coverage
 
+# Playwright
+test-results
+playwright-report
+
 # Submodule
 git-hooks/.git

@@ -8,6 +8,7 @@ export default defineNuxtConfig({
       include: [
         '../eslint.config.*',
         '../vitest.config.*',
+        '../playwright.config.*',
         '../**/*.unit.spec.ts',
       ],
     },
