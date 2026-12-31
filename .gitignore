@@ -1,0 +1,13 @@
+# Node.js
+/node_modules/
+
+# Nuxt
+/.nuxt/
+/.output/
+
+# Vitest
+/coverage/
+
+# Playwright
+/test-results/
+/playwright-report/
