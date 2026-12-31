@@ -28,18 +28,18 @@ jobs:
     strategy:
       matrix:
         os: [ubuntu-latest, macos-latest, windows-latest]
-    uses: TanChiaChun/git-hooks/.github/workflows/workflows-vue.yml@main
+    uses: TanChiaChun/git-hooks/.github/workflows/workflow-vue.yml@main
     with:
       os: ${{ matrix.os }}
   playwright:
     if: ${{ github.event_name != 'workflow_dispatch' || inputs.run_playwright }}
-    uses: TanChiaChun/git-hooks/.github/workflows/workflows-playwright.yml@main
+    uses: TanChiaChun/git-hooks/.github/workflows/workflow-playwright.yml@main
   markdown:
     if: ${{ github.event_name != 'workflow_dispatch' || inputs.run_markdown }}
     strategy:
       matrix:
         os: [ubuntu-latest, macos-latest, windows-latest]
-    uses: TanChiaChun/git-hooks/.github/workflows/workflows-markdown.yml@main
+    uses: TanChiaChun/git-hooks/.github/workflows/workflow-markdown.yml@main
     with:
       os: ${{ matrix.os }}
       submodules: true
