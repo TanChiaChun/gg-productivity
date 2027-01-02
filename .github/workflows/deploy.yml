@@ -1,0 +1,12 @@
+name: Deploy Nuxt to Vercel
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  deploy:
+    uses: TanChiaChun/git-hooks/.github/workflows/workflow-nuxt-vercel.yml@main
+    secrets: inherit
